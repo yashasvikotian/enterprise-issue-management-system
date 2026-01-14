@@ -1,0 +1,6 @@
+Flask
+Flask-JWT-Extended
+Flask-RESTX
+Flask-SQLAlchemy
+uwsgi
+psycopg2
